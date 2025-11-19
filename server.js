@@ -3,8 +3,8 @@ const fs = require('fs');
 const path = require('path');
 require('dotenv').config(); // Load environment variables from .env file
 
-const hostname = 'mmdly.com';
-const port = 3000;
+const hostname = '127.0.0.1';
+const port = 8888;
 
 const server = http.createServer((req, res) => {
   console.log(`Request for ${req.url} received.`);
